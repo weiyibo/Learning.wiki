@@ -51,3 +51,16 @@
 `h1 > strong {color: red;} -- <h1>This is <strong>very</strong> important.</h1> ` 
 > Selects any strong element that is a direct child of an h1 element.<br/> 
 _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
+
+### Selecting Adjacent Sibling Elements
+```div + p {color: red;}
+   <div>
+     <h2>My name is Donald</h2>
+     <p>I live in Duckburg.</p>
+     <p> test</p> 
+   </div>
+   <p>My best friend is Mickey.</p>
+   <p>I will not be styled.</p>
+```
+> Selects all <p> elements that are placed immediately after <h1> elements <br/>
+  (so <p>My best friend is Mickey.</p> will change to red)
