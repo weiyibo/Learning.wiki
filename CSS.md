@@ -1,1 +1,53 @@
-CSS
+## family-font
+`p {family-font: monospace, Helvetica} `
+* When 'monospace' does not work, the 'Helvetica' will be default
+
+## Selector
+### Element Selector
+`h1 {color: red;}`
+### Grouping Selector
+`h2, p {color: gray;}`
+> h2 & p will apply the gray color
+### The universal selector
+`* {color: red;}`
+> This declaration is equivalent to a grouped selector that lists every single element contained within the document.
+### Attribute Selectors
+`h1[class] {color: silver;} -- <h1 class="hoopla">Hello</h1>`
+> Select all h1 elements that have a class attribute with any value 
+
+`a[href][title] {font-weight: bold;} -- <a href="http://www.w3.org/" title="W3C Home">W3C</a>`
+> any HTML hyperlink that has both an href and a title attribute
+
+`a[href="http://www.w3.org/"][title="W3C Home"] {font-size: 200%;} -- <a href="http://www.w3.org/" title="W3C Home">W3C</a>`
+> any HTML hyperlink that has both an href with a value of http://www.w3.org/ and a title attribute with a value of W3C Home
+
+### Selection Based on Partial Attribute Values
+`span[class~="barren"] {font-style: italic;} -- <span class="barren rocky">Mercury</span>`
+> Selects span element with an attribute class whose value contains the barren a space-separated list of words.
+
+`span[class*="cloud"] {font-style: italic;} -- <span class="cloudy barren">Venus</span>`
+> Selects span element with an attribute class whose value contains the substring cloud
+
+`a[href^="https:"] {font-weight: bold;} -- <a href="http://www.w3.org/" title="W3C Home">W3C</a>`
+> Selects a element with an attribute href whose value begins with https:
+
+`a[href$=".pdf"] {font-weight: bold;} <a href="w3c.pdf" title="W3C Home">W3C</a>`
+> Selects a element with an attribute href whose value ends with .pdf
+
+`
+*[lang|="en"] {color: white;} -- <h1 lang="en">Hello!</h1> / <p lang="en-us">Greetings!</p>
+`
+> Selects any element with an attribute lang whose value starts with en followed by a dash (U+002D) or whose value is exactly equal to en (en / en-)
+
+### The Case Insensitivity Identifier
+`a[href$='.PDF' i] {color: white;} -- <a href="w3c.pdf" title="W3C Home">W3C</a> / <a href="w3c.pDf" title="W3C Home">W3C</a>`
+> Selects a element with an attribute href whose value ends with .pdf / .Pdf / pDf ...
+
+### Descendant Selectors
+`h1 em {color: gray;} -- <h1><em>Hello</em> </h1>` 
+> Every em element found within an h1
+
+### Selecting Children
+`h1 > strong {color: red;} -- <h1>This is <strong>very</strong> important.</h1> ` 
+> Selects any strong element that is a direct child of an h1 element.<br/> 
+_**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
