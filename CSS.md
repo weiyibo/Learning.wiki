@@ -62,5 +62,31 @@ _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
    <p>My best friend is Mickey.</p>
    <p>I will not be styled.</p>
 ```
-> Selects all <p> elements that are placed immediately after <h1> elements <br/>
-  (so <p>My best friend is Mickey.</p> will change to red)
+> Selects all p element that are placed immediately after h1 element <br/>
+  (so `<p>My best friend is Mickey.</p>` will change to red)
+
+### Selecting Following Siblings
+```
+<div>A div element.</div>
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+
+<p>The first paragraph.</p>
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+
+<h2>Another list</h2>
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+```
+> Set a background color for all ul elements that are preceded by a p element with the same parent <br/>
+The last two ul change the color
