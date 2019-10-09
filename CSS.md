@@ -90,4 +90,4 @@ _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
 </div>
 ```
 > Set a background color for all ul elements that are preceded by a p element with the same parent <br/>
-The last two ul change the color. The last ul after p & they have same 
+The last two ul change the color. The last ul after p & they have same div parent
