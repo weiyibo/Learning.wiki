@@ -67,26 +67,27 @@ _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
 
 ### Selecting Following Siblings
 ```
-<div>A div element.</div>
-<ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
-</ul>
+<div>
+  <ul>
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
 
-<p>The first paragraph.</p>
-<ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
-</ul>
+  <p>The first paragraph.</p>
+  <ul>
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
 
-<h2>Another list</h2>
-<ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
-</ul>
+  <h2>Another list</h2>
+  <ul>
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
+</div>
 ```
 > Set a background color for all ul elements that are preceded by a p element with the same parent <br/>
-The last two ul change the color
+The last two ul change the color. The last ul after p & they have same 
