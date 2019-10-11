@@ -128,5 +128,7 @@ In fact, it’s possible that the same element could be selected by two or more 
 
 Selector | Add Values
 ------------ | -------------
-ID attribute `#id` | 0,1,0,0
-Class attribute `.class`, attribute selection `a[title]`, pseudo-class `a:hover` | 0,0,1,0
+ID attribute `#id{}` | 0,1,0,0
+Class attribute `.class{}`, attribute selection `a[title]{}`, pseudo-class `a:hover{}` | 0,0,1,0
+element selection `p{}`, pseudo-element `p::first-line {}` | 0,0,0,1
+Combinators and the universal selector | do not contribute anything to the specificity
