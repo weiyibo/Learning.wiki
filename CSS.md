@@ -121,3 +121,6 @@ a[href] img:only-of-type {border: 5px solid black;}
 <a href="http://w3.org/"><b>•</b><img src="w3.png" alt="W3C"></a>
 ```
 > :only-of-type will match any element that is the only of its type among all its siblings 
+
+## Specificity and the Cascade
+In fact, it’s possible that the same element could be selected by two or more rules, each with its own selector.For every rule, the user agent evaluates the specificity of the selector and attaches it to each declaration in the rule. When an element has two or more conflicting property declarations, the one with the highest specificity will win out.
