@@ -133,6 +133,7 @@ ID attribute `#id{}` | 0,1,0,0
 Class attribute `.class{}`, attribute selection `a[title]{}`, pseudo-class `a:hover{}` | 0,0,1,0
 element selection `p{}`, pseudo-element `p::first-line {}` | 0,0,0,1
 Combinators and the universal selector | do not contribute anything to the specificity
+!important | has the highest value
 
 ```
 ul#nav li.active a {}
@@ -145,6 +146,7 @@ ul, li, a | element selector | 0,0,0,3
 Total | | 0,1,1,3
 
 `#footer *:not(nav) li`
+
 Selector | Group | Add Values
 ------------ | ------------- | ------------- 
 #footer | ID selector | 0,1,0,0
