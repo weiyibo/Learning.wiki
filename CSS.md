@@ -53,7 +53,8 @@
 _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
 
 ### Selecting Adjacent Sibling Elements
-```div + p {color: red;}
+```
+   div + p {color: red;}
    <div>
      <h2>My name is Donald</h2>
      <p>I live in Duckburg.</p>
@@ -62,11 +63,14 @@ _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
    <p>My best friend is Mickey.</p>
    <p>I will not be styled.</p>
 ```
-> Selects all p element that are placed immediately after h1 element <br/>
+> Selects all p element that are placed immediately after div element <br/>
   (so `<p>My best friend is Mickey.</p>` will change to red)
 
 ### Selecting Following Siblings
 ```
+p ~ ul {
+  background: red;
+}
 <div>
   <ul>
     <li>Coffee</li>
@@ -91,3 +95,29 @@ _**NOT**_ `<h1>This is <em>really <strong>very</strong></em> important.</h1>`
 ```
 > Set a background color for all ul elements that are preceded by a p element with the same parent <br/>
 The last two ul change the color. The last ul after p & they have same div parent
+
+### Pseudo-Class Selector
+`:root {border: 10px dotted gray;}`
+> Select the root element of document, in HTML it is always html tag
+
+```
+p:empty {display: none;} 
+<p></p>
+<p> </p>
+<p>
+</p>
+<p><!—-a comment--></p>
+```
+> Select any p tag that has no children of any kind, including text nodes, which covers both text and whitespace.(so only the first and the last p selected)
+
+```
+img:only-child {border: 1px solid black;}
+<div><p>This is a paragraph.</p></div>
+```
+> Select p which is the only element in its parent
+
+```
+a[href] img:only-of-type {border: 5px solid black;}
+<a href="http://w3.org/"><b>•</b><img src="w3.png" alt="W3C"></a>
+```
+> :only-of-type will match any element that is the only of its type among all its siblings 
