@@ -124,3 +124,9 @@ a[href] img:only-of-type {border: 5px solid black;}
 
 ## Specificity and the Cascade
 In fact, it’s possible that the same element could be selected by two or more rules, each with its own selector.For every rule, the user agent evaluates the specificity of the selector and attaches it to each declaration in the rule. When an element has two or more conflicting property declarations, the one with the highest specificity will win out.
+
+
+Selector | Add Values
+------------ | -------------
+ID attribute `#id` | 0,1,0,0
+Class attribute `.class`, attribute selection `a[title]`, pseudo-class `a:hover` | 0,0,1,0
